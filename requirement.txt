@@ -1,0 +1,26 @@
+# Core versions for compatibility
+numpy==1.23.5
+tensorflow==2.10.0
+keras==2.10.0
+
+# DeepFace for emotion & face recognition
+deepface==0.0.79
+
+# PyQt5 for GUI
+PyQt5==5.15.9
+
+# Other dependencies that DeepFace & TensorFlow often need
+opencv-python==4.8.0.76
+matplotlib==3.7.1
+pandas==1.5.3
+scipy==1.10.1
+tqdm==4.65.0
+requests==2.31.0
+
+# Flask (if you’re running server-based modules)
+Flask==2.2.5
+
+# Optional but recommended
+h5py==3.8.0
+protobuf==3.20.3
+python -c "import tensorflow as tf; import deepface; print('TF:', tf.__version__); print('DeepFace works!')"
